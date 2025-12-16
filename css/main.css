@@ -1,0 +1,263 @@
+:root{
+    --main-color: #3B141C;
+    --yellow-color :#F3961C;
+    --menu-section :#252525;
+}
+
+
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.main-text h3{
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    position: relative;
+}
+.main-text h3::after{
+    position: absolute;
+    background-color: var(--yellow-color);
+    content: "";
+    width: 60px;
+    height: 4px;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-34px);
+    border-radius: 6px;
+}
+.navbar{
+    background-color: var(--main-color);
+}
+.navbar .logo-nav .logo-img{
+    width: 50px;
+    height: 50px;
+}
+@media(max-width:767px){
+    .navbar .logo-nav .logo-img{
+        width: 30px;
+        height: 30px;
+    }
+}
+.navbar .navbar-nav .nav-item .nav-link{
+    font-weight: 200;
+}
+/* .navbar .navbar-nav .nav-item .nav-link.active,
+.navbar .navbar-nav .nav-item .nav-link:focus{
+    color:red ;
+    } */
+    
+.coffee-main{
+    background-color: var(--main-color);
+}
+@media(max-width:767px){
+    .coffee-main .container{
+        flex-direction: column;
+    }
+    .coffee-main .describe{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
+.coffee-main .describe .main-txt{
+    color: var(--yellow-color);
+    font-family: "Playwrite NO", cursive;
+}
+.coffee-main .describe p{
+    color: #ccc;
+    font-size: 13px;
+}
+
+.coffee-main .describe .btn-order,
+.coffee-main .describe .btn-contact{
+    border-radius: 25px;
+    padding: 10px;
+}
+.coffee-main .describe .btn-order{
+    color: var(--main-color);
+    background-color: var(--yellow-color);
+}
+.coffee-main .describe .btn-contact{
+    color: white;
+    border: 1px solid white;
+    background-color:var(--main-color) ;
+}
+@media(min-width:991px){
+    .coffee-main .coffee-img img{
+        height: 550px;
+        padding-left: 70px;
+    }
+}
+.coffee-main .coffee-img img{
+    width: 100%;
+}
+
+.menu {
+    background-color: var(--menu-section);
+}
+.menu .menu-list{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+}
+.menu .menu-list .item{
+    justify-self: center;
+}
+@media(max-width:767px){
+    .menu .menu-list .item{
+        max-width: 350px;
+    }
+}
+.menu .menu-list .item p{
+    color: #CCC;
+    font-size: 12px;
+    max-width: 200px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.menu .menu-list .item img{
+    height: 200px;
+    width: 200px;
+}
+.our-team{
+    padding: 60px 0;
+}
+@media (max-width:991px){
+    .our-team .content{
+        flex-direction: column;
+    }
+    .our-team .team-img img {
+        margin-bottom: 15px;
+    }
+}
+@media(max-width:767px){
+    .our-team .info p{
+        font-size: 15px;
+        max-width: 300px;
+    }
+}
+.our-team .info p{
+    width: 100%;
+    color: red;
+}
+.our-team .team-img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+.our-team .info{
+    margin-left: auto;
+    margin-right: auto;
+}
+.our-team .info p{
+    text-align: center;
+    margin: 40px 0;
+    line-height: 20px;
+            width: 450px;
+}
+
+
+.Testimonials{
+    position: relative;
+    background-color: #FAF4F5;
+}
+.Testimonials .container{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+}
+.Testimonials .team img{
+        width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.Testimonials .team p{}
+.Testimonials .team span{
+    width: 200px;
+    display: inline-block;
+}
+.Testimonials .arrow-left{
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    display: none;
+}
+.Testimonials .arrow-right{
+    display: none;
+    transform: translateY(-50%);
+    right: 30px;
+    position: absolute;
+    top: 50%;
+}
+.Testimonials .arrow-right .arrow-color,
+.Testimonials .arrow-left .arrow-color{
+    color: var(--yellow-color);
+}
+@media (min-width:1200px){
+    .Testimonials .arrow-right,
+    .Testimonials .arrow-left{
+        display: block;
+    }
+}
+
+
+.gallery .content-gallery .image{
+    justify-self: center;
+}
+.gallery .content-gallery .image img{
+    width: 300px;
+    height: 200px;
+    border-radius: 6px;
+}
+.gallery .content-gallery{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+}
+
+.contact-us{
+    background-color:#FAF4F5 ;
+}
+
+@media (max-width:767px){
+    .contact-us .content-contact{
+        flex-direction: column;
+    }
+    .contact-us .content-contact .info{
+        margin-bottom: 20px;
+    }
+}
+form input[type="text"],
+form input[type="email"]{
+    outline: none;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    border-bottom: 1px solid #ccc;
+}
+form textarea{
+    resize: none;
+    outline: none;
+    border: none;
+    height: 80px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+form .sub-btn{
+    border: none;
+    padding: 5px 10px;
+    border-radius: 25px;
+    transition: .3s;
+    cursor: pointer;
+    background-color: var(--main-color);
+}
+
+.footer{
+    background-color: var(--menu-section);
+}
